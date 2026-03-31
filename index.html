@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreya Bistro | Fine Dining Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-main">Shreya</span>
+        <span class="logo-sub">Bistro</span>
+      </div>
+
+      <nav class="nav" id="navMenu">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#tables">Table Plans</a>
+        <a href="#about">About</a>
+        <a href="#reservation">Reservation</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Shreya Bistro – Taste You’ll Remember.</h1>
+        <p>
+          Welcome to <strong>Shreya Bistro</strong> – where every plate is a story, 
+          every flavor is a memory, and every visit feels like home.
+        </p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn primary-btn">View Menu</a>
+          <a href="#reservation" class="btn secondary-btn">Book a Table</a>
+        </div>
+        <div class="hero-tags">
+          <span>Pure Veg</span>
+          <span>Family Friendly</span>
+          <span>Free Home Delivery</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Today’s Highlights</h3>
+        <ul id="highlightsList">
+          <!-- JS se aayega -->
+        </ul>
+        <p class="hero-note">Open today: <strong>11:00 AM – 11:00 PM</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Signature Menu</h2>
+        <p>Fresh ingredients, bold flavors, and recipes passed down with love.</p>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- JS se cards generate honge -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Plans Section -->
+  <section class="section section-alt" id="tables">
+    <div class="container">
+      <div class="section-header">
+        <h2>Table & Celebration Plans</h2>
+        <p>Choose the perfect setup for your special moments.</p>
+      </div>
+
+      <div class="table-grid" id="tablePlans">
+        <!-- JS se cards generate honge -->
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>About Shreya Bistro</h2>
+        <p>
+          Started as a small family kitchen, Shreya Bistro has grown into a cozy 
+          neighborhood restaurant where food feels like a warm hug.
+        </p>
+        <p>
+          From hand-ground masalas to slow-cooked gravies, we believe in doing 
+          things the right way – no shortcuts, only real flavors.
+        </p>
+        <div class="about-highlights">
+          <div>
+            <h3>100% Veg</h3>
+            <p>Pure vegetarian kitchen with separate Jain options.</p>
+          </div>
+          <div>
+            <h3>Hygienic & Safe</h3>
+            <p>Regular sanitization, quality checks, and fresh produce daily.</p>
+          </div>
+          <div>
+            <h3>Family Friendly</h3>
+            <p>Spacious seating, cozy ambience, and kids’ special menu.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-image-card">
+        <div class="about-image-text">
+          <h3>Since 2015</h3>
+          <p>Serving happiness on every plate for over 10 years.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="section section-alt" id="reservation">
+    <div class="container reservation-container">
+      <div class="reservation-text">
+        <h2>Book Your Table</h2>
+        <p>Celebration, date night, or a family dinner – reserve your table in advance.</p>
+      </div>
+
+      <form class="reservation-form" id="reservationForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="e.g. 9876543210" required />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div class="form-group">
+            <label for="time">Time</label>
+            <input type="time" id="time" required />
+          </div>
+          <div class="form-group">
+            <label for="people">No. of Guests</label>
+            <select id="people">
+              <option>2</option>
+              <option>3–4</option>
+              <option>5–8</option>
+              <option>9–12</option>
+              <option>Party (12+)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Special Request (optional)</label>
+          <textarea id="message" rows="3" placeholder="Birthday, anniversary, Jain food, etc."></textarea>
+        </div>
+
+        <button type="submit" class="btn primary-btn full-width">Confirm Reservation</button>
+        <p class="form-note">* Demo only – backend / WhatsApp integration required.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact / Footer Section -->
+  <footer class="footer" id="contact">
+    <div class="container footer-container">
+      <div class="footer-col">
+        <h3>Shreya Bistro</h3>
+        <p>Where good food meets good mood.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>📍 12, Main Market Road, Your City</p>
+        <p>📞 +91-98765 43210</p>
+        <p>📧 hello@shreyabistro.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Timings</h4>
+        <p>Mon–Fri: 11:00 AM – 10:30 PM</p>
+        <p>Sat–Sun: 11:00 AM – 11:30 PM</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Shreya Bistro. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

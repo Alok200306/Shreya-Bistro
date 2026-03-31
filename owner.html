@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shreya Bistro | Owner Panel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="owner-body">
+  <header class="header">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-main">Shreya</span>
+        <span class="logo-sub">Owner Panel</span>
+      </div>
+      <nav class="nav owner-nav">
+        <a href="index.html">← Back to Website</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container owner-container">
+      <div class="owner-left">
+        <h2>Update Menu (No Coding Needed)</h2>
+        <p class="owner-sub">
+          Jo bhi naya item add karna hai, yahan form bharo.  
+          <br />Data <strong>browser ke andar safe</strong> rahega (localStorage).
+        </p>
+
+        <form id="ownerForm" class="reservation-form owner-form">
+          <div class="form-group">
+            <label for="categorySelect">Category</label>
+            <select id="categorySelect" required>
+              <option value="starters">Starters</option>
+              <option value="mains">Main Course</option>
+              <option value="desserts">Desserts</option>
+              <option value="drinks">Drinks</option>
+              <option value="tables">Table / Booking Plan</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="itemName">Item Name</label>
+            <input type="text" id="itemName" placeholder="e.g. Paneer Tikka Sizzler" required />
+          </div>
+
+          <div class="form-group">
+            <label for="itemPrice">Price (₹)</label>
+            <input type="number" id="itemPrice" min="0" step="1" placeholder="e.g. 320" required />
+          </div>
+
+          <div class="form-group">
+            <label for="itemImage">Photo URL</label>
+            <input type="url" id="itemImage" placeholder="https://example.com/dish.jpg" required />
+          </div>
+
+          <div class="form-group">
+            <label for="itemDesc">Short Description (optional)</label>
+            <textarea id="itemDesc" rows="2" placeholder="e.g. Char-grilled paneer with spices."></textarea>
+          </div>
+
+          <button type="submit" class="btn primary-btn full-width">Add Item</button>
+          <p class="form-note">* Customer page refresh karoge to naya item dikhega.</p>
+        </form>
+      </div>
+
+      <div class="owner-right">
+        <h3>Current Items</h3>
+        <p class="owner-sub">Category select karo, list niche dikhegi. Delete bhi kar sakte ho.</p>
+
+        <div class="form-group">
+          <label for="listCategorySelect">View Category</label>
+          <select id="listCategorySelect">
+            <option value="starters">Starters</option>
+            <option value="mains">Main Course</option>
+            <option value="desserts">Desserts</option>
+            <option value="drinks">Drinks</option>
+            <option value="tables">Table / Booking Plan</option>
+          </select>
+        </div>
+
+        <div id="itemsList" class="owner-items-list">
+          <!-- JS se items render honge -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="owner.js"></script>
+</body>
+</html>
